@@ -1,0 +1,71 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "GT",
+  "name": "Guatemala"
+ },
+ "at": "2026-12-07T01:04:13Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 58436,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12721,
+   "bytes": 899772,
+   "south": 13.7358,
+   "north": 14.5391
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12469,
+   "bytes": 899768,
+   "south": 14.539,
+   "north": 14.6131
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12179,
+   "bytes": 899752,
+   "south": 14.613,
+   "north": 14.7158
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 12227,
+   "bytes": 899749,
+   "south": 14.7158,
+   "north": 15.3145
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 8840,
+   "bytes": 637312,
+   "south": 15.3145,
+   "north": 17.8287
+  }
+ ],
+ "bytes": 4236353,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 10841,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 10841,
+    "bytes": 794957,
+    "south": 13.7384,
+    "north": 17.8196
+   }
+  ],
+  "bytes": 794957,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-gt",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 7625
+}
